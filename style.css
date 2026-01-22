@@ -1,0 +1,42 @@
+ body{
+background-size: cover;
+background-image: url("IMG/d.jpg")
+}
+.H {
+  text-align: center;
+color: #FFFFFF
+}
+.p{
+  font-family: "Aldrich", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  text-align: center;
+}
+#t {
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#fan{
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#q{
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#e{
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+#r{
+  font-family: "Fugaz One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+p{
+color: #FFFFFF;
+}
